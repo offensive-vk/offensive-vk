@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“La mejor manera de predecir el futuro es implementarlo.”—David Heinemeier Hansson ❞</i>
+<i>❝"No trabajé duro para que Ruby fuera perfecto para todos, porque te sientes diferente a mí. Ningún lenguaje puede ser perfecto para todos. Intenté hacer que Ruby fuera perfecto para mí, pero tal vez no sea perfecto para ti. El lenguaje perfecto para Guido van Rossum es probablemente Python".— Yukihiro Matsumoto, también conocido como "Matz", creador de Ruby ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
