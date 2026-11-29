@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“软件就像熵：它很难掌握，没有重量，并且遵循热力学第二定律；即，它总是在增加。”——诺曼·奥古斯丁❞</i>
+<i>❝“我并没有努力让 Ruby 适合每个人，因为你和我的感觉不同。没有一种语言能够适合每个人。我试图让 Ruby 适合我，但也许它并不适合你。Guido van Rossum 的完美语言可能是 Python。”—— Ruby 的创建者 Yukihiro Matsumoto，又名“Matz”❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
