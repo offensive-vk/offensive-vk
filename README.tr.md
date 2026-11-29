@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“Yazılım entropi gibidir: Kavranması zordur, hiçbir ağırlığı yoktur ve Termodinamiğin İkinci Yasasına uyar; yani her zaman artar.”— Norman Augustine ❞</i>
+<i>❝"Ruby'yi herkes için mükemmel kılmak için çok çalışmadım çünkü sen benden farklı hissediyorsun. Hiçbir dil herkes için mükemmel olamaz. Ruby'yi kendim için mükemmel yapmaya çalıştım ama belki senin için mükemmel değildir. Guido van Rossum için mükemmel dil muhtemelen Python'dur."— Yukihiro Matsumoto, namı diğer "Matz", Ruby'nin yaratıcısı ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
