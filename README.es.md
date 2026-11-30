@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝"No trabajé duro para que Ruby fuera perfecto para todos, porque te sientes diferente a mí. Ningún lenguaje puede ser perfecto para todos. Intenté hacer que Ruby fuera perfecto para mí, pero tal vez no sea perfecto para ti. El lenguaje perfecto para Guido van Rossum es probablemente Python".— Yukihiro Matsumoto, también conocido como "Matz", creador de Ruby ❞</i>
+<i>❝“Comentar tu código es como limpiar tu baño: nunca querrás hacerlo, pero realmente crea una experiencia más placentera para ti y tus invitados”.—Ryan Campbell ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
