@@ -1,5 +1,5 @@
 # 📊 Daily Repository Statistics
-Generated on ⏰ **Nov 29, Sunday 11:57:34 PM**
+Generated on ⏰ **Nov 30, Monday 07:54:50 AM**
 
 ## 📂 File Character Counts (Alphabetically)
 - ACTIVITY.md: **1656** characters
@@ -33,13 +33,13 @@ Generated on ⏰ **Nov 29, Sunday 11:57:34 PM**
 - assets/lines-of-code.svg: **3308** characters
 - assets/mine-dark.svg: **38492** characters
 - assets/mine-light.svg: **38465** characters
-- assets/notable.svg: **229492** characters
-- assets/people.svg: **69792** characters
-- assets/reactions.svg: **11042** characters
+- assets/notable.svg: **3537** characters
+- assets/people.svg: **3553** characters
+- assets/reactions.svg: **9768** characters
 - assets/shocked.gif: **952063** characters
-- assets/stargazers.svg: **47758** characters
+- assets/stargazers.svg: **47668** characters
 - assets/starlists.svg: **8497** characters
-- assets/tickets.svg: **22104** characters
+- assets/tickets.svg: **22451** characters
 - assets/topics.svg: **3277** characters
 - compose.yaml: **546** characters
 - package.json: **2107** characters
@@ -57,11 +57,11 @@ Generated on ⏰ **Nov 29, Sunday 11:57:34 PM**
 
 ## 📋 Summary
 - 🗂️ **Total files:** 52
-- ✒️ **Total character count:** 4327048
-- 📊 **Average characters per file:** 83212
-- 📝 **Total word count:** 231517
-- 🧾 **Total lines:** 13212
-- 📐 **Average words per file:** 4452
+- ✒️ **Total character count:** 4033837
+- 📊 **Average characters per file:** 77573
+- 📝 **Total word count:** 230585
+- 🧾 **Total lines:** 13100
+- 📐 **Average words per file:** 4434
 - 🏆 **Largest file:** assets/shocked.gif (**952063** characters)
 - 🥉 **Smallest file:** RECENT.md (**59** characters)
 
