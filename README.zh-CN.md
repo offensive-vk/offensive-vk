@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“我并没有努力让 Ruby 适合每个人，因为你和我的感觉不同。没有一种语言能够适合每个人。我试图让 Ruby 适合我，但也许它并不适合你。Guido van Rossum 的完美语言可能是 Python。”—— Ruby 的创建者 Yukihiro Matsumoto，又名“Matz”❞</i>
+<i>❝据说大约 70% 的病毒作者是根据有组织犯罪集团的合同工作的。❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
@@ -147,21 +147,21 @@
 
 <!--START_SECTION:activity-->
 
-1.  🔒 已关闭问题[#31079](https://github.com/offensive-vk/offensive-vk/issues/31079)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-2.  🔒 已关闭问题[#31091](https://github.com/offensive-vk/offensive-vk/issues/31091)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-3.  🔒 已关闭问题[#31087](https://github.com/offensive-vk/offensive-vk/issues/31087)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-4.  🔒 已关闭问题[#31090](https://github.com/offensive-vk/offensive-vk/issues/31090)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-5.  🔒 已关闭问题[#31088](https://github.com/offensive-vk/offensive-vk/issues/31088)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-6.  🔒 已关闭问题[#31085](https://github.com/offensive-vk/offensive-vk/issues/31085)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-7.  🔒 已关闭问题[#31089](https://github.com/offensive-vk/offensive-vk/issues/31089)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-8.  🔒 已关闭问题[#31082](https://github.com/offensive-vk/offensive-vk/issues/31082)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-9.  🔒 已关闭问题[#31086](https://github.com/offensive-vk/offensive-vk/issues/31086)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-10. 🔒 已关闭问题[#31084](https://github.com/offensive-vk/offensive-vk/issues/31084)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-11. 🔒 已关闭问题[#31083](https://github.com/offensive-vk/offensive-vk/issues/31083)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-12. 🔒 已关闭问题[#31081](https://github.com/offensive-vk/offensive-vk/issues/31081)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-13. 🔒 已关闭问题[#31076](https://github.com/offensive-vk/offensive-vk/issues/31076)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-14. 🔒 已关闭问题[#31071](https://github.com/offensive-vk/offensive-vk/issues/31071)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
-15. 🔒 已关闭问题[#31080](https://github.com/offensive-vk/offensive-vk/issues/31080)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+1.  🔒 已关闭问题[#31131](https://github.com/offensive-vk/offensive-vk/issues/31131)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+2.  🔒 已关闭问题[#31130](https://github.com/offensive-vk/offensive-vk/issues/31130)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+3.  🔒 已关闭问题[#31129](https://github.com/offensive-vk/offensive-vk/issues/31129)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+4.  🔒 已关闭问题[#31128](https://github.com/offensive-vk/offensive-vk/issues/31128)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+5.  🔒 已关闭问题[#31125](https://github.com/offensive-vk/offensive-vk/issues/31125)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+6.  🔒 已关闭问题[#31124](https://github.com/offensive-vk/offensive-vk/issues/31124)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+7.  🔒 已关闭问题[#31123](https://github.com/offensive-vk/offensive-vk/issues/31123)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+8.  🔒 已关闭问题[#31122](https://github.com/offensive-vk/offensive-vk/issues/31122)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+9.  🔒 已关闭问题[#31121](https://github.com/offensive-vk/offensive-vk/issues/31121)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+10. 🔒 已关闭问题[#31120](https://github.com/offensive-vk/offensive-vk/issues/31120)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+11. 🔒 已关闭问题[#31119](https://github.com/offensive-vk/offensive-vk/issues/31119)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+12. 🔒 已关闭问题[#31118](https://github.com/offensive-vk/offensive-vk/issues/31118)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+13. 🔒 已关闭问题[#31117](https://github.com/offensive-vk/offensive-vk/issues/31117)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+14. 🔒 已关闭问题[#31116](https://github.com/offensive-vk/offensive-vk/issues/31116)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
+15. 🔒 已关闭问题[#31115](https://github.com/offensive-vk/offensive-vk/issues/31115)在[进攻-vk/进攻-vk](https://github.com/offensive-vk/offensive-vk)
     <!--END_SECTION:activity-->
 
 </p>
