@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝"Ruby'yi herkes için mükemmel kılmak için çok çalışmadım çünkü sen benden farklı hissediyorsun. Hiçbir dil herkes için mükemmel olamaz. Ruby'yi kendim için mükemmel yapmaya çalıştım ama belki senin için mükemmel değildir. Guido van Rossum için mükemmel dil muhtemelen Python'dur."— Yukihiro Matsumoto, namı diğer "Matz", Ruby'nin yaratıcısı ❞</i>
+<i>❝“10 kişilik bir yazılım proje ekibinde, kendilerini net olumsuz üreticiler haline getirecek kadar kusur üreten muhtemelen 3 kişi vardır.”— Gordon Schulmeyer ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
@@ -147,21 +147,21 @@
 
 <!--START_SECTION:activity-->
 
-1.  🔒 Kapalı konu[#31079](https://github.com/offensive-vk/offensive-vk/issues/31079)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-2.  🔒 Kapalı konu[#31091](https://github.com/offensive-vk/offensive-vk/issues/31091)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-3.  🔒 Kapalı konu[#31087](https://github.com/offensive-vk/offensive-vk/issues/31087)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-4.  🔒 Kapalı konu[#31090](https://github.com/offensive-vk/offensive-vk/issues/31090)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-5.  🔒 Kapalı konu[#31088](https://github.com/offensive-vk/offensive-vk/issues/31088)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-6.  🔒 Kapalı konu[#31085](https://github.com/offensive-vk/offensive-vk/issues/31085)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-7.  🔒 Kapalı konu[#31089](https://github.com/offensive-vk/offensive-vk/issues/31089)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-8.  🔒 Kapalı konu[#31082](https://github.com/offensive-vk/offensive-vk/issues/31082)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-9.  🔒 Kapalı konu[#31086](https://github.com/offensive-vk/offensive-vk/issues/31086)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-10. 🔒 Kapalı konu[#31084](https://github.com/offensive-vk/offensive-vk/issues/31084)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-11. 🔒 Kapalı konu[#31083](https://github.com/offensive-vk/offensive-vk/issues/31083)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-12. 🔒 Kapalı konu[#31081](https://github.com/offensive-vk/offensive-vk/issues/31081)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-13. 🔒 Kapalı konu[#31076](https://github.com/offensive-vk/offensive-vk/issues/31076)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-14. 🔒 Kapalı konu[#31071](https://github.com/offensive-vk/offensive-vk/issues/31071)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
-15. 🔒 Kapalı konu[#31080](https://github.com/offensive-vk/offensive-vk/issues/31080)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+1.  🔒 Kapalı konu[#31131](https://github.com/offensive-vk/offensive-vk/issues/31131)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+2.  🔒 Kapalı konu[#31130](https://github.com/offensive-vk/offensive-vk/issues/31130)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+3.  🔒 Kapalı konu[#31129](https://github.com/offensive-vk/offensive-vk/issues/31129)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+4.  🔒 Kapalı konu[#31128](https://github.com/offensive-vk/offensive-vk/issues/31128)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+5.  🔒 Kapalı konu[#31125](https://github.com/offensive-vk/offensive-vk/issues/31125)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+6.  🔒 Kapalı konu[#31124](https://github.com/offensive-vk/offensive-vk/issues/31124)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+7.  🔒 Kapalı konu[#31123](https://github.com/offensive-vk/offensive-vk/issues/31123)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+8.  🔒 Kapalı konu[#31122](https://github.com/offensive-vk/offensive-vk/issues/31122)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+9.  🔒 Kapalı konu[#31121](https://github.com/offensive-vk/offensive-vk/issues/31121)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+10. 🔒 Kapalı konu[#31120](https://github.com/offensive-vk/offensive-vk/issues/31120)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+11. 🔒 Kapalı konu[#31119](https://github.com/offensive-vk/offensive-vk/issues/31119)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+12. 🔒 Kapalı konu[#31118](https://github.com/offensive-vk/offensive-vk/issues/31118)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+13. 🔒 Kapalı konu[#31117](https://github.com/offensive-vk/offensive-vk/issues/31117)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+14. 🔒 Kapalı konu[#31116](https://github.com/offensive-vk/offensive-vk/issues/31116)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
+15. 🔒 Kapalı konu[#31115](https://github.com/offensive-vk/offensive-vk/issues/31115)içinde[saldırı-vk/saldırı-vk](https://github.com/offensive-vk/offensive-vk)
     <!--END_SECTION:activity-->
 
 </p>
