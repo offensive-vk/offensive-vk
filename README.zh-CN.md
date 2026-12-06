@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝据说大约 70% 的病毒作者是根据有组织犯罪集团的合同工作的。❞</i>
+<i>❝根据一项调查，您的 Android 设备中的大多数应用程序都会泄露您的数据，因此请注意。❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
