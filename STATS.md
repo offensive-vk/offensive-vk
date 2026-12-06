@@ -1,5 +1,5 @@
 # 📊 Daily Repository Statistics
-Generated on ⏰ **Dec 06, Sunday 03:08:02 AM**
+Generated on ⏰ **Dec 06, Sunday 01:13:37 PM**
 
 ## 📂 File Character Counts (Alphabetically)
 - ACTIVITY.md: **7861** characters
@@ -9,13 +9,13 @@ Generated on ⏰ **Dec 06, Sunday 03:08:02 AM**
 - GREETINGS.md: **350** characters
 - LICENSE: **34650** characters
 - NOTICE.txt: **218** characters
-- README.ar.md: **17032** characters
-- README.de.md: **16844** characters
+- README.ar.md: **17006** characters
+- README.de.md: **16789** characters
 - README.es.md: **16731** characters
-- README.md: **16717** characters
+- README.md: **16561** characters
 - README.ru.md: **17864** characters
 - README.tr.md: **16810** characters
-- README.zh-CN.md: **16539** characters
+- README.zh-CN.md: **16570** characters
 - RECENT.md: **59** characters
 - SECURITY.md: **1171** characters
 - STARRED.md: **10912** characters
@@ -33,11 +33,11 @@ Generated on ⏰ **Dec 06, Sunday 03:08:02 AM**
 - assets/lines-of-code.svg: **3308** characters
 - assets/mine-dark.svg: **38492** characters
 - assets/mine-light.svg: **38465** characters
-- assets/notable.svg: **233385** characters
+- assets/notable.svg: **232559** characters
 - assets/people.svg: **69792** characters
 - assets/reactions.svg: **11042** characters
 - assets/shocked.gif: **952063** characters
-- assets/stargazers.svg: **53270** characters
+- assets/stargazers.svg: **47852** characters
 - assets/starlists.svg: **8497** characters
 - assets/tickets.svg: **22104** characters
 - assets/topics.svg: **3277** characters
@@ -57,11 +57,11 @@ Generated on ⏰ **Dec 06, Sunday 03:08:02 AM**
 
 ## 📋 Summary
 - 🗂️ **Total files:** 52
-- ✒️ **Total character count:** 4323041
-- 📊 **Average characters per file:** 83135
-- 📝 **Total word count:** 231437
-- 🧾 **Total lines:** 13265
-- 📐 **Average words per file:** 4450
+- ✒️ **Total character count:** 4316591
+- 📊 **Average characters per file:** 83011
+- 📝 **Total word count:** 231109
+- 🧾 **Total lines:** 13205
+- 📐 **Average words per file:** 4444
 - 🏆 **Largest file:** assets/shocked.gif (**952063** characters)
 - 🥉 **Smallest file:** RECENT.md (**59** characters)
 
