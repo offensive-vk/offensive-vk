@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝Laut einer Umfrage geben die meisten Apps auf Ihrem Android-Gerät Ihre Daten preis, seien Sie sich also bewusst.❞</i>
+<i>❝„Wir müssen vor allem über Veränderungen Bescheid wissen; niemand möchte oder muss 16 Stunden am Tag daran erinnert werden, dass seine Schuhe an sind.“ – David Hubel ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
