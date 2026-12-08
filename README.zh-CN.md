@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝根据一项调查，您的 Android 设备中的大多数应用程序都会泄露您的数据，因此请注意。❞</i>
+<i>❝“如果您的程序有十个参数，您可能会错过一些参数。”— Alan Perlis ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
