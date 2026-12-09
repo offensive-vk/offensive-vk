@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“Comentar tu código es como limpiar tu baño: nunca querrás hacerlo, pero realmente crea una experiencia más placentera para ti y tus invitados”.—Ryan Campbell ❞</i>
+<i>❝“Quizás las historias sean sólo datos con alma.”— Brené Brown❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
@@ -147,21 +147,21 @@
 
 <!--START_SECTION:activity-->
 
-1.  🔒 Número cerrado[#31079](https://github.com/offensive-vk/offensive-vk/issues/31079)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-2.  🔒 Número cerrado[#31091](https://github.com/offensive-vk/offensive-vk/issues/31091)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-3.  🔒 Número cerrado[#31087](https://github.com/offensive-vk/offensive-vk/issues/31087)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-4.  🔒 Número cerrado[#31090](https://github.com/offensive-vk/offensive-vk/issues/31090)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-5.  🔒 Número cerrado[#31088](https://github.com/offensive-vk/offensive-vk/issues/31088)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-6.  🔒 Número cerrado[#31085](https://github.com/offensive-vk/offensive-vk/issues/31085)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-7.  🔒 Número cerrado[#31089](https://github.com/offensive-vk/offensive-vk/issues/31089)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-8.  🔒 Número cerrado[#31082](https://github.com/offensive-vk/offensive-vk/issues/31082)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-9.  🔒 Número cerrado[#31086](https://github.com/offensive-vk/offensive-vk/issues/31086)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-10. 🔒 Número cerrado[#31084](https://github.com/offensive-vk/offensive-vk/issues/31084)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-11. 🔒 Número cerrado[#31083](https://github.com/offensive-vk/offensive-vk/issues/31083)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-12. 🔒 Número cerrado[#31081](https://github.com/offensive-vk/offensive-vk/issues/31081)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-13. 🔒 Número cerrado[#31076](https://github.com/offensive-vk/offensive-vk/issues/31076)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-14. 🔒 Número cerrado[#31071](https://github.com/offensive-vk/offensive-vk/issues/31071)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
-15. 🔒 Número cerrado[#31080](https://github.com/offensive-vk/offensive-vk/issues/31080)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+1.  🔒 Número cerrado[#31131](https://github.com/offensive-vk/offensive-vk/issues/31131)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+2.  🔒 Número cerrado[#31130](https://github.com/offensive-vk/offensive-vk/issues/31130)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+3.  🔒 Número cerrado[#31129](https://github.com/offensive-vk/offensive-vk/issues/31129)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+4.  🔒 Número cerrado[#31128](https://github.com/offensive-vk/offensive-vk/issues/31128)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+5.  🔒 Número cerrado[#31125](https://github.com/offensive-vk/offensive-vk/issues/31125)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+6.  🔒 Número cerrado[#31124](https://github.com/offensive-vk/offensive-vk/issues/31124)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+7.  🔒 Número cerrado[#31123](https://github.com/offensive-vk/offensive-vk/issues/31123)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+8.  🔒 Número cerrado[#31122](https://github.com/offensive-vk/offensive-vk/issues/31122)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+9.  🔒 Número cerrado[#31121](https://github.com/offensive-vk/offensive-vk/issues/31121)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+10. 🔒 Número cerrado[#31120](https://github.com/offensive-vk/offensive-vk/issues/31120)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+11. 🔒 Número cerrado[#31119](https://github.com/offensive-vk/offensive-vk/issues/31119)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+12. 🔒 Número cerrado[#31118](https://github.com/offensive-vk/offensive-vk/issues/31118)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+13. 🔒 Número cerrado[#31117](https://github.com/offensive-vk/offensive-vk/issues/31117)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+14. 🔒 Número cerrado[#31116](https://github.com/offensive-vk/offensive-vk/issues/31116)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
+15. 🔒 Número cerrado[#31115](https://github.com/offensive-vk/offensive-vk/issues/31115)en[ofensivo-vk/ofensivo-vk](https://github.com/offensive-vk/offensive-vk)
     <!--END_SECTION:activity-->
 
 </p>
