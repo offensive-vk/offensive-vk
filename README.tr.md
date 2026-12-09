@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“10 kişilik bir yazılım proje ekibinde, kendilerini net olumsuz üreticiler haline getirecek kadar kusur üreten muhtemelen 3 kişi vardır.”— Gordon Schulmeyer ❞</i>
+<i>❝“Belki de hikayeler yalnızca ruhu olan verilerdir.” — Brené Brown❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
