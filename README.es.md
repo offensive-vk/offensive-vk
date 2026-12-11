@@ -54,11 +54,11 @@
    
 ## 💫 About Me:
 
-🔭_La perfección no es el`goal`_.<br>🧑‍💻 Me gusta auditar computadoras y`code`.<br>🤝 Soy .<br>✨ Vivir dentro del`terminal`.<br>🌱 Actualmente estoy aprendiendo_LLM_cosita.<br>💬 Pregúntame sobre la automatización.<br>⚡ Dato curioso: no es divertido, solo registros.<br>💥 No pienses, solo hazlo.<br>📧_Encontrarás una manera_.
+🔭_La perfección no es el`goal`_.<br>🧑‍💻 Me gusta auditar computadoras y`code`.<br>🤝 Estoy averiguando cosas.<br>✨ Vivir dentro del`terminal`.<br>🌱 Actualmente estoy aprendiendo_LLM_cosita.<br>💬 Consultame sobre seguridad y sistemas.<br>⚡ Dato curioso: no es divertido, solo registros.<br>💥 No pienses, solo hazlo.<br>📧_Siempre hay otra manera_.
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“Quizás las historias sean sólo datos con alma.”— Brené Brown❞</i>
+<i>❝“La mejor manera de obtener información precisa en Usenet es publicar algo incorrecto y esperar las correcciones.”— Matthew Austern ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
