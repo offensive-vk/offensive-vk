@@ -24,8 +24,8 @@ jobs:
 
       - name: 🧹 Background Cleanup Job with a Touch of Color
         run: |
-          sudo apt update -y; sudo apt install lolcat neofetch -y
-          neofetch | lolcat 
+          sudo apt update -y; sudo apt install lolcat inxi -y
+          inxi | lolcat 
           uname -a | lolcat
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "💾 Disk Usage:"; df -T | lolcat >> $GITHUB_STEP_SUMMARY

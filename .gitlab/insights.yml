@@ -1,5 +1,5 @@
 bugsCharts:
-  title: "Sample Insight"
+  title: "Insights Of the App"
   charts:
     - title: "Monthly bugs created"
       description: "Open bugs created per month"
