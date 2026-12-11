@@ -54,11 +54,11 @@
    
 ## 💫 About Me:
 
-🔭_Mükemmellik bu değil`goal`_.<br>🧑‍💻 Bilgisayarı denetlemeyi severim`code`.<br>🤝ben.<br>✨ İçinde yaşamak`terminal`.<br>🌱 Şu anda öğreniyorum_Yüksek Lisans'lar_şey.<br>💬Bana otomasyonu sorun.<br>⚡ Eğlenceli gerçek: eğlence yok, sadece günlükler.<br>💥Düşünme, sadece yap.<br>📧_Bir yol bulacaksın_.
+🔭_Mükemmellik bu değil`goal`_.<br>🧑‍💻 Bilgisayarı denetlemeyi severim`code`.<br>🤝 Bazı şeyleri çözüyorum.<br>✨ İçinde yaşamak`terminal`.<br>🌱 Şu anda öğreniyorum_Yüksek Lisans'lar_şey.<br>💬Bana güvenlik ve sistemler hakkında sorun.<br>⚡ Eğlenceli gerçek: eğlence yok, sadece günlükler.<br>💥Düşünme, sadece yap.<br>📧_Her zaman başka bir yol vardır_.
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“Belki de hikayeler yalnızca ruhu olan verilerdir.” — Brené Brown❞</i>
+<i>❝"Usenet'te doğru bilgi almanın en iyi yolu yanlış bir şey paylaşmak ve düzeltilmesini beklemektir."— Matthew Austern ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
