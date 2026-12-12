@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“La mejor manera de obtener información precisa en Usenet es publicar algo incorrecto y esperar las correcciones.”— Matthew Austern ❞</i>
+<i>❝Las computadoras tienen memoria o RAM, que almacena elementos en la computadora cuando no están en uso. El procesador almacena todo lo que su computadora necesita para funcionar.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
