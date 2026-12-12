@@ -12,7 +12,7 @@ concurrency:
 env:
   DOCKER: docker.io
   GITHUB: ghcr.io
-  GITLAB: registry.gitlab.com
+  # GITLAB: registry.gitlab.com
   DOCKERFILE: ./Dockerfile
   DEVCONTAINER: ./devcontainer
   MULTI_ARCH: true
@@ -20,7 +20,7 @@ env:
   OWNER: ${{ github.repository_owner }}
   GLCR: ${{ secrets.GLCR_SLUG }}
   GHCR: ${{ secrets.GHCR_SLUG }}
-  DOCKERHUB: ${{ secrets.DOCKER_USER }}/${{secrets.DOCKER_USER }}
+  DOCKERHUB: ${{ secrets.DOCKER_USER }}/${{ secrets.DOCKER_USER }}
   USERNAME: ${{ secrets.DOCKER_USER }}
   PASSWORD: ${{ secrets.DOCKER_TOKEN }}
   GLCR_PASSWORD: ${{ secrets.GLCR_TOKEN }}
@@ -52,7 +52,7 @@ jobs:
           images: |
             ${{ env.DOCKERHUB }}
             ${{ env.GHCR }}
-            ${{ env.GLCR }}
+            # ${{ env.GLCR }}
           tags: |
             type=edge
           flavor: |
@@ -103,7 +103,7 @@ jobs:
         run: |
           docker buildx imagetools inspect ${{ env.DOCKERHUB }}:${{ steps.meta.outputs.version }}
           docker buildx imagetools inspect ${{ env.GHCR }}:${{ steps.meta.outputs.version }}
-          docker buildx imagetools inspect ${{ env.GLCR }}:${{ steps.meta.outputs.version }}
+          # docker buildx imagetools inspect ${{ env.GLCR }}:${{ steps.meta.outputs.version }}
 
       - name: Inspect Images
         if: github.event_name != 'pull_request'
@@ -112,8 +112,8 @@ jobs:
           docker image inspect ${{ env.DOCKERHUB }}:${{ steps.meta.outputs.version }}
           docker pull ${{ env.GHCR }}:${{ steps.meta.outputs.version }}
           docker image inspect ${{ env.GHCR }}:${{ steps.meta.outputs.version }}
-          docker pull ${{ env.GLCR }}:${{ steps.meta.outputs.version }}
-          docker image inspect ${{ env.GLCR }}:${{ steps.meta.outputs.version }}
+          # docker pull ${{ env.GLCR }}:${{ steps.meta.outputs.version }}
+          # docker image inspect ${{ env.GLCR }}:${{ steps.meta.outputs.version }}
 
       - name: Install Cosign
         if: github.event_name != 'pull_request'
