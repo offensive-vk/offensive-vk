@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“在 Usenet 上获取准确信息的最佳方法是发布错误内容并等待更正。”— Matthew Austern ❞</i>
+<i>❝计算机具有内存或 RAM，可在不使用时将项目存储在计算机上。处理器存储计算机运行所需的一切。❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
