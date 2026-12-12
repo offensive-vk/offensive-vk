@@ -54,11 +54,11 @@
    
 ## 💫 About Me:
 
-🔭_Perfektion ist nicht das`goal`_.<br>🧑‍💻 Ich auditiere gerne Computer &`code`.<br>🤝 Ich finde Dinge heraus.<br>✨ Leben im Inneren`terminal`.<br>🌱 Ich lerne gerade_LLMs_Ding.<br>💬 Fragen Sie mich nach Sicherheit und Systemen.<br>⚡ Lustige Tatsache: Kein Spaß, nur Protokolle.<br>💥 Nicht denken, sondern einfach tun.<br>📧_Es gibt immer einen anderen Weg_.
+🔭_Perfektion ist nicht das`goal`_.<br>🧑‍💻 Ich auditiere gerne Computer &`code`.<br>🤝 Ich finde Dinge heraus.<br>✨ Leben im Inneren`terminal`.<br>🌱 Ich lerne gerade_LLMs_Ding.<br>💬 Fragen Sie mich nach Sicherheit und Systemen.<br>⚡ Lustige Tatsache: Kein Spaß, nur Protokolle.<br>💥Denke nicht, tue es einfach.<br>📧_Es gibt immer einen anderen Weg_.
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝„Der beste Weg, genaue Informationen im Usenet zu erhalten, besteht darin, etwas Falsches zu posten und auf Korrekturen zu warten.“ – Matthew Austern ❞</i>
+<i>❝Computer verfügen über einen Arbeitsspeicher oder RAM, der Elemente auf dem Computer speichert, wenn sie nicht verwendet werden. Der Prozessor speichert alles, was Ihr Computer zum Betrieb benötigt.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
