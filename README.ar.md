@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝تحتوي أجهزة الكمبيوتر على ذاكرة أو ذاكرة وصول عشوائي (RAM)، تقوم بتخزين العناصر الموجودة على الكمبيوتر عندما لا تكون قيد الاستخدام. يقوم المعالج بتخزين كل ما يحتاجه جهاز الكمبيوتر الخاص بك لتشغيله.❞</i>
+<i>❝"إن علوم الكمبيوتر لا تتعلق بأجهزة الكمبيوتر أكثر من علم الفلك الذي يتعلق بالتلسكوبات." - Edsger W. Dijkstra ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
@@ -147,21 +147,21 @@
 
 <!--START_SECTION:activity-->
 
-1.  🔒 قضية مغلقة[#31131](https://github.com/offensive-vk/offensive-vk/issues/31131)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-2.  🔒 قضية مغلقة[#31130](https://github.com/offensive-vk/offensive-vk/issues/31130)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-3.  🔒 قضية مغلقة[#31129](https://github.com/offensive-vk/offensive-vk/issues/31129)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-4.  🔒 قضية مغلقة[#31128](https://github.com/offensive-vk/offensive-vk/issues/31128)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-5.  🔒 قضية مغلقة[#31125](https://github.com/offensive-vk/offensive-vk/issues/31125)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-6.  🔒 قضية مغلقة[#31124](https://github.com/offensive-vk/offensive-vk/issues/31124)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-7.  🔒 قضية مغلقة[#31123](https://github.com/offensive-vk/offensive-vk/issues/31123)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-8.  🔒 قضية مغلقة[#31122](https://github.com/offensive-vk/offensive-vk/issues/31122)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-9.  🔒 قضية مغلقة[#31121](https://github.com/offensive-vk/offensive-vk/issues/31121)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-10. 🔒 قضية مغلقة[#31120](https://github.com/offensive-vk/offensive-vk/issues/31120)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-11. 🔒 قضية مغلقة[#31119](https://github.com/offensive-vk/offensive-vk/issues/31119)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-12. 🔒 قضية مغلقة[#31118](https://github.com/offensive-vk/offensive-vk/issues/31118)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-13. 🔒 قضية مغلقة[#31117](https://github.com/offensive-vk/offensive-vk/issues/31117)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-14. 🔒 قضية مغلقة[#31116](https://github.com/offensive-vk/offensive-vk/issues/31116)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
-15. 🔒 قضية مغلقة[#31115](https://github.com/offensive-vk/offensive-vk/issues/31115)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+1.  🔒 قضية مغلقة[#31132](https://github.com/offensive-vk/offensive-vk/issues/31132)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+2.  🔒 قضية مغلقة[#31131](https://github.com/offensive-vk/offensive-vk/issues/31131)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+3.  🔒 قضية مغلقة[#31130](https://github.com/offensive-vk/offensive-vk/issues/31130)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+4.  🔒 قضية مغلقة[#31129](https://github.com/offensive-vk/offensive-vk/issues/31129)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+5.  🔒 قضية مغلقة[#31128](https://github.com/offensive-vk/offensive-vk/issues/31128)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+6.  🔒 قضية مغلقة[#31125](https://github.com/offensive-vk/offensive-vk/issues/31125)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+7.  🔒 قضية مغلقة[#31124](https://github.com/offensive-vk/offensive-vk/issues/31124)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+8.  🔒 قضية مغلقة[#31123](https://github.com/offensive-vk/offensive-vk/issues/31123)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+9.  🔒 قضية مغلقة[#31122](https://github.com/offensive-vk/offensive-vk/issues/31122)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+10. 🔒 قضية مغلقة[#31121](https://github.com/offensive-vk/offensive-vk/issues/31121)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+11. 🔒 قضية مغلقة[#31120](https://github.com/offensive-vk/offensive-vk/issues/31120)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+12. 🔒 قضية مغلقة[#31119](https://github.com/offensive-vk/offensive-vk/issues/31119)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+13. 🔒 قضية مغلقة[#31118](https://github.com/offensive-vk/offensive-vk/issues/31118)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+14. 🔒 قضية مغلقة[#31117](https://github.com/offensive-vk/offensive-vk/issues/31117)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
+15. 🔒 قضية مغلقة[#31116](https://github.com/offensive-vk/offensive-vk/issues/31116)في[هجوم-vk/هجوم-vk](https://github.com/offensive-vk/offensive-vk)
     <!--END_SECTION:activity-->
 
 </p>
