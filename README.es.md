@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“La informática no se trata de computadoras, como la astronomía no se trata de telescopios.”—Edsger W. Dijkstra ❞</i>
+<i>❝Solo 2 de las 500 supercomputadoras principales ejecutan Windows y 485 son Linux.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
