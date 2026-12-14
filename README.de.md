@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝„In der Informatik geht es genauso wenig um Computer wie in der Astronomie um Teleskope.“ – Edsger W. Dijkstra ❞</i>
+<i>❝Nur 2 der 500 besten Supercomputer laufen unter Windows und 485 sind Linux.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
