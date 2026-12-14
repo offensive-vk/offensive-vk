@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“Bilgisayar Bilimi, astronominin teleskoplarla ilgili olmadığı kadar bilgisayarlarla da ilgili değildir.”— Edsger W. Dijkstra ❞</i>
+<i>❝En iyi 500 süper bilgisayardan yalnızca 2'si Windows'ta çalışıyor ve 485'i Linux'tur.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
