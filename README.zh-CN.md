@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“计算机科学不再是关于计算机，就像天文学不再是关于望远镜一样。”— Edsger W. Dijkstra ❞</i>
+<i>❝排名前 500 的超级计算机中只有 2 台运行 Windows，485 台是 Linux。❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
