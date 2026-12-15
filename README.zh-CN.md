@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝排名前 500 的超级计算机中只有 2 台运行 Windows，485 台是 Linux。❞</i>
+<i>❝航天飞机从未在元旦或除夕飞行，因为它的计算机无法处理一年的翻转。❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
