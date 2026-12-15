@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝Solo 2 de las 500 supercomputadoras principales ejecutan Windows y 485 son Linux.❞</i>
+<i>❝El transbordador espacial nunca voló el día o la víspera de Año Nuevo porque sus computadoras no podían soportar un cambio de año.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
