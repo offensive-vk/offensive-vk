@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝En iyi 500 süper bilgisayardan yalnızca 2'si Windows'ta çalışıyor ve 485'i Linux'tur.❞</i>
+<i>❝Uzay Mekiği yılbaşı gününde veya arifesinde hiç uçmadı çünkü bilgisayarları bir yıllık yenilemeyi kaldıramadı.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
