@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝Nur 2 der 500 besten Supercomputer laufen unter Windows und 485 sind Linux.❞</i>
+<i>❝Das Space Shuttle flog nie am Neujahrstag oder Silvesterabend, weil seine Computer einen Jahreswechsel nicht bewältigen konnten.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
