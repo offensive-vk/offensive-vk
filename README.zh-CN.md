@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝航天飞机从未在元旦或除夕飞行，因为它的计算机无法处理一年的翻转。❞</i>
+<i>❝无论你使用 Mozilla、Chrome Explore，请知道，Mosaic 是《我刚出生时》中的第一个浏览器。❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
