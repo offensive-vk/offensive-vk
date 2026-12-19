@@ -54,11 +54,11 @@
    
 ## 💫 About Me:
 
-🔭_Perfektion ist nicht das`goal`_.<br>🧑‍💻 Ich auditiere gerne Computer &`code`.<br>🤝 Ich finde Dinge heraus.<br>✨ Leben im Inneren`terminal`.<br>🌱 Ich lerne gerade_LLMs_Ding.<br>💬 Fragen Sie mich nach Sicherheit und Systemen.<br>⚡ Lustige Tatsache: Kein Spaß, nur Protokolle.<br>💥Denke nicht, tue es einfach.<br>📧_Es gibt immer einen anderen Weg_.
+🔭_Perfektion ist nicht das`goal`_.<br>🧑‍💻 Ich auditiere gerne Computer &`code`.<br>🤝 Ich finde Dinge heraus.<br>✨ Leben im Inneren`terminal`.<br>🌱 Ich lerne gerade_LLMs_Ding.<br>💬 Fragen Sie mich nach Sicherheit und Systemen.<br>⚡ Lustige Tatsache: Kein Spaß, nur Protokolle.<br>💥 Nicht denken, sondern einfach tun.<br>📧_Es gibt immer einen anderen Weg_.
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝Das Space Shuttle flog nie am Neujahrstag oder Silvesterabend, weil seine Computer einen Jahreswechsel nicht bewältigen konnten.❞</i>
+<i>❝„Auf die Spitze getriebene Einfachheit wird zu Eleganz.“ – Jon Franklin ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
