@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝无论你使用 Mozilla、Chrome Explore，请知道，Mosaic 是《我刚出生时》中的第一个浏览器。❞</i>
+<i>❝“简单到极致，就会变得优雅。”——乔恩·富兰克林❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
