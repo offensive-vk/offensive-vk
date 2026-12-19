@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝Uzay Mekiği yılbaşı gününde veya arifesinde hiç uçmadı çünkü bilgisayarları bir yıllık yenilemeyi kaldıramadı.❞</i>
+<i>❝"Basitlik aşırıya taşındığında zarafete dönüşür." - Jon Franklin ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
