@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝El transbordador espacial nunca voló el día o la víspera de Año Nuevo porque sus computadoras no podían soportar un cambio de año.❞</i>
+<i>❝“La simplicidad, llevada al extremo, se convierte en elegancia.”— Jon Franklin ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
