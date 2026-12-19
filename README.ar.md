@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝سواء كنت تستخدم Mozilla أو Chrome Explore، فيرجى العلم أن Mosaic كان أول متصفح في لحظة ولادتي.❞</i>
+<i>❝"البساطة، إلى أقصى الحدود، تصبح أناقة." - جون فرانكلين ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
