@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝"Basitlik aşırıya taşındığında zarafete dönüşür." - Jon Franklin ❞</i>
+<i>❝Orijinal Halo 3. kişiydi ve Mac için tasarlandı. 2000 yılında Microsoft, Bungie'yi satın aldı ve onu orijinal Xbox'a özel hale getirdi.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
