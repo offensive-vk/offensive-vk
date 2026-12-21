@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“La simplicidad, llevada al extremo, se convierte en elegancia.”— Jon Franklin ❞</i>
+<i>❝"UNIX es simple. Sólo hace falta ser un genio para entender su simplicidad."— Dennis Ritchie ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
