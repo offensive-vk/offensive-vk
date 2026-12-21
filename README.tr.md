@@ -54,11 +54,11 @@
    
 ## 💫 About Me:
 
-🔭_Mükemmellik bu değil`goal`_.<br>🧑‍💻 Bilgisayarı denetlemeyi severim`code`.<br>🤝 Bazı şeyleri çözüyorum.<br>✨ İçinde yaşamak`terminal`.<br>🌱 Şu anda öğreniyorum_Yüksek Lisans'lar_şey.<br>💬Güvenlik ve sistemler hakkında bana sorun.<br>⚡ Eğlenceli gerçek: eğlence yok, sadece günlükler.<br>💥Düşünme, sadece yap.<br>📧_Her zaman başka bir yol vardır_.
+🔭_Mükemmellik bu değil`goal`_.<br>🧑‍💻 Bilgisayarı denetlemeyi severim`code`.<br>🤝 Bazı şeyleri çözüyorum.<br>✨ İçinde yaşamak`terminal`.<br>🌱 Şu anda öğreniyorum_Yüksek Lisans'lar_şey.<br>💬Bana güvenlik ve sistemler hakkında sorun.<br>⚡ Eğlenceli gerçek: eğlence yok, sadece günlükler.<br>💥Düşünme, sadece yap.<br>📧_Her zaman başka bir yol vardır_.
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝Orijinal Halo 3. kişiydi ve Mac için tasarlandı. 2000 yılında Microsoft, Bungie'yi satın aldı ve onu orijinal Xbox'a özel hale getirdi.❞</i>
+<i>❝"UNIX basittir. Onun basitliğini anlamak için dahi olmak yeterlidir."— Dennis Ritchie ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
