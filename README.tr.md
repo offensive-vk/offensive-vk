@@ -54,11 +54,11 @@
    
 ## 💫 About Me:
 
-🔭_Mükemmellik bu değil`goal`_.<br>🧑‍💻 Bilgisayarı denetlemeyi severim`code`.<br>🤝 Bazı şeyleri çözüyorum.<br>✨ İçinde yaşamak`terminal`.<br>🌱 Şu anda öğreniyorum_Yüksek Lisans'lar_şey.<br>💬Bana güvenlik ve sistemler hakkında sorun.<br>⚡ Eğlenceli gerçek: eğlence yok, sadece günlükler.<br>💥Düşünme, sadece yap.<br>📧_Her zaman başka bir yol vardır_.
+🔭_Mükemmellik bu değil`goal`_.<br>🧑‍💻 Bilgisayarı denetlemeyi severim`code`.<br>🤝 Bazı şeyleri çözüyorum.<br>✨ İçinde yaşamak`terminal`.<br>🌱 Şu anda öğreniyorum_Yüksek Lisans'lar_şey.<br>💬Güvenlik ve sistemler hakkında bana sorun.<br>⚡ Eğlenceli gerçek: eğlence yok, sadece günlükler.<br>💥Düşünme, sadece yap.<br>📧_Her zaman başka bir yol vardır_.
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝"UNIX basittir. Onun basitliğini anlamak için dahi olmak yeterlidir."— Dennis Ritchie ❞</i>
+<i>❝“2031'de avukatlar çoğu geliştirme ekibinin parçası olacak.”— Grady Booch ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
