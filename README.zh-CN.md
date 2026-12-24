@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“简单到极致，就会变得优雅。”——乔恩·富兰克林❞</i>
+<i>❝Windows 不允许创建标记为 CON、PRN、AUX 或 NUL 的文件夹。这些是 DOS 保留的关键字。❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
