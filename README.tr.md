@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“2031'de avukatlar çoğu geliştirme ekibinin parçası olacak.”— Grady Booch ❞</i>
+<i>❝Mayıs 1997'de, Deep Blue olarak bilinen bir IBM süper bilgisayarı, bir zamanlar hiçbir makineye kaybetmemekle övünen, o zamanın dünya satranç şampiyonu Garry Kasparov'u yendi. 15 yıl sonra Deep Blue'nun yaptığı kritik hamlenin yazılımındaki bir hatadan kaynaklandığı ortaya çıktı.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
