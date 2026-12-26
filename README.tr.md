@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝Mayıs 1997'de, Deep Blue olarak bilinen bir IBM süper bilgisayarı, bir zamanlar hiçbir makineye kaybetmemekle övünen, o zamanın dünya satranç şampiyonu Garry Kasparov'u yendi. 15 yıl sonra Deep Blue'nun yaptığı kritik hamlenin yazılımındaki bir hatadan kaynaklandığı ortaya çıktı.❞</i>
+<i>❝“Belirtimi programa uyacak şekilde değiştirmek, tersini yapmaktan daha kolaydır.”— Alan Perlis ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
