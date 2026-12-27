@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“Es más fácil cambiar la especificación para adaptarla al programa que viceversa.”—Alan Perlis ❞</i>
+<i>❝Durante la producción de Toy Story 2, Pixar borró accidentalmente toda la película de sus servidores. La película fue guardada por una empleada, una nueva madre, que trabajaba desde casa y tenía los datos guardados en su computadora personal.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
