@@ -49,5 +49,4 @@
 48. ✅ Approved on pull request [#499](https://github.com/offensive-vk/UntilEverything/pull/499) in [offensive-vk/UntilEverything](https://github.com/offensive-vk/UntilEverything)
 49. ✅ Approved on pull request [#499](https://github.com/offensive-vk/UntilEverything/pull/499) in [offensive-vk/UntilEverything](https://github.com/offensive-vk/UntilEverything)
 50. ✅ Approved on pull request [#502](https://github.com/offensive-vk/UntilEverything/pull/502) in [offensive-vk/UntilEverything](https://github.com/offensive-vk/UntilEverything)
-51. ✅ Approved on pull request [#498](https://github.com/offensive-vk/UntilEverything/pull/498) in [offensive-vk/UntilEverything](https://github.com/offensive-vk/UntilEverything)
 <!--END_SECTION:activity-->
