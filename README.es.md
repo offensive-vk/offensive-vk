@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝Durante la producción de Toy Story 2, Pixar borró accidentalmente toda la película de sus servidores. La película fue guardada por una empleada, una nueva madre, que trabajaba desde casa y tenía los datos guardados en su computadora personal.❞</i>
+<i>❝“Algunas personas, cuando se enfrentan a un problema, piensan: 'Lo sé, usaré expresiones regulares'. Ahora tienen dos problemas.”— Jamie Zawinski ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
