@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“Algunas personas, cuando se enfrentan a un problema, piensan: 'Lo sé, usaré expresiones regulares'. Ahora tienen dos problemas.”— Jamie Zawinski ❞</i>
+<i>❝"Qué raro es que mantener el código de otra persona sea similar a entrar en un edificio bellamente diseñado, que admiras mientras caminas y planeas cómo agregar un ala o hacer algunas redecoraciones. Más a menudo, mantener el código de otra persona es como ser arrojado de cabeza a una gran pila de basura viscosa y maloliente".— Bill Venners ❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
