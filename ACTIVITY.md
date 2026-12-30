@@ -46,7 +46,4 @@
 45. 🔒 Closed issue [#31094](https://github.com/offensive-vk/offensive-vk/issues/31094) in [offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
 46. 🔒 Closed issue [#31093](https://github.com/offensive-vk/offensive-vk/issues/31093) in [offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
 47. 🔒 Closed issue [#31092](https://github.com/offensive-vk/offensive-vk/issues/31092) in [offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-48. ✅ Approved on pull request [#499](https://github.com/offensive-vk/UntilEverything/pull/499) in [offensive-vk/UntilEverything](https://github.com/offensive-vk/UntilEverything)
-49. ✅ Approved on pull request [#499](https://github.com/offensive-vk/UntilEverything/pull/499) in [offensive-vk/UntilEverything](https://github.com/offensive-vk/UntilEverything)
-50. ✅ Approved on pull request [#502](https://github.com/offensive-vk/UntilEverything/pull/502) in [offensive-vk/UntilEverything](https://github.com/offensive-vk/UntilEverything)
 <!--END_SECTION:activity-->
