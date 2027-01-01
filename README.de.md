@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝TYPEWRITER ist das längste Wort, das Sie mit den Buchstaben nur in einer Zeile der Tastatur Ihres Computers schreiben können.❞</i>
+<i>❝„Es ist besser zu warten, bis ein produktiver Programmierer verfügbar ist, als darauf zu warten, dass der erste verfügbare Programmierer produktiv wird.“ – Steve McConnell❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
@@ -147,21 +147,21 @@
 
 <!--START_SECTION:activity-->
 
-1.  🔒 Geschlossenes Problem[#31132](https://github.com/offensive-vk/offensive-vk/issues/31132)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-2.  🔒 Geschlossenes Problem[#31131](https://github.com/offensive-vk/offensive-vk/issues/31131)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-3.  🔒 Geschlossenes Problem[#31130](https://github.com/offensive-vk/offensive-vk/issues/31130)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-4.  🔒 Geschlossenes Problem[#31129](https://github.com/offensive-vk/offensive-vk/issues/31129)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-5.  🔒 Geschlossenes Problem[#31128](https://github.com/offensive-vk/offensive-vk/issues/31128)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-6.  🔒 Geschlossenes Problem[#31125](https://github.com/offensive-vk/offensive-vk/issues/31125)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-7.  🔒 Geschlossenes Problem[#31124](https://github.com/offensive-vk/offensive-vk/issues/31124)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-8.  🔒 Geschlossenes Problem[#31123](https://github.com/offensive-vk/offensive-vk/issues/31123)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-9.  🔒 Geschlossenes Problem[#31122](https://github.com/offensive-vk/offensive-vk/issues/31122)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-10. 🔒 Geschlossenes Problem[#31121](https://github.com/offensive-vk/offensive-vk/issues/31121)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-11. 🔒 Geschlossenes Problem[#31120](https://github.com/offensive-vk/offensive-vk/issues/31120)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-12. 🔒 Geschlossenes Problem[#31119](https://github.com/offensive-vk/offensive-vk/issues/31119)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-13. 🔒 Geschlossenes Problem[#31118](https://github.com/offensive-vk/offensive-vk/issues/31118)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-14. 🔒 Geschlossenes Problem[#31117](https://github.com/offensive-vk/offensive-vk/issues/31117)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
-15. 🔒 Geschlossenes Problem[#31116](https://github.com/offensive-vk/offensive-vk/issues/31116)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+1.  🔒 Geschlossenes Problem[#31144](https://github.com/offensive-vk/offensive-vk/issues/31144)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+2.  🔒 Geschlossenes Problem[#31142](https://github.com/offensive-vk/offensive-vk/issues/31142)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+3.  🔒 Geschlossenes Problem[#31141](https://github.com/offensive-vk/offensive-vk/issues/31141)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+4.  🔒 Geschlossenes Problem[#31139](https://github.com/offensive-vk/offensive-vk/issues/31139)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+5.  🔒 Geschlossenes Problem[#31138](https://github.com/offensive-vk/offensive-vk/issues/31138)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+6.  🔒 Geschlossenes Problem[#31137](https://github.com/offensive-vk/offensive-vk/issues/31137)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+7.  🔒 Geschlossenes Problem[#31135](https://github.com/offensive-vk/offensive-vk/issues/31135)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+8.  🔒 Geschlossenes Problem[#31134](https://github.com/offensive-vk/offensive-vk/issues/31134)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+9.  🔒 Geschlossenes Problem[#31133](https://github.com/offensive-vk/offensive-vk/issues/31133)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+10. 🔒 Geschlossenes Problem[#31132](https://github.com/offensive-vk/offensive-vk/issues/31132)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+11. 🔒 Geschlossenes Problem[#31131](https://github.com/offensive-vk/offensive-vk/issues/31131)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+12. 🔒 Geschlossenes Problem[#31130](https://github.com/offensive-vk/offensive-vk/issues/31130)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+13. 🔒 Geschlossenes Problem[#31129](https://github.com/offensive-vk/offensive-vk/issues/31129)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+14. 🔒 Geschlossenes Problem[#31128](https://github.com/offensive-vk/offensive-vk/issues/31128)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
+15. 🔒 Geschlossenes Problem[#31125](https://github.com/offensive-vk/offensive-vk/issues/31125)In[offensive-vk/offensive-vk](https://github.com/offensive-vk/offensive-vk)
     <!--END_SECTION:activity-->
 
 </p>
