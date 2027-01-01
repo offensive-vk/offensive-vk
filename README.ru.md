@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝"Как редко случается, что поддержка чужого кода сродни входу в красиво спроектированное здание, которым вы восхищаетесь, прогуливаясь вокруг и планируя, как добавить пристройку или сделать косметический ремонт. Чаще всего поддержка чужого кода — это все равно, что быть брошенным с головой в большую кучу скользкого, вонючего мусора" — Билл Веннерс ❞</i>
+<i>❝ «Лучше дождаться появления продуктивного программиста, чем ждать, пока первый доступный программист станет продуктивным» — Стив МакКоннелл❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
@@ -147,21 +147,21 @@
 
 <!--START_SECTION:activity-->
 
-1.  🔒 Вопрос закрыт.[#31132](https://github.com/offensive-vk/offensive-vk/issues/31132)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-2.  🔒 Вопрос закрыт.[#31131](https://github.com/offensive-vk/offensive-vk/issues/31131)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-3.  🔒 Вопрос закрыт.[#31130](https://github.com/offensive-vk/offensive-vk/issues/31130)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-4.  🔒 Вопрос закрыт.[#31129](https://github.com/offensive-vk/offensive-vk/issues/31129)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-5.  🔒 Вопрос закрыт.[#31128](https://github.com/offensive-vk/offensive-vk/issues/31128)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-6.  🔒 Вопрос закрыт.[#31125](https://github.com/offensive-vk/offensive-vk/issues/31125)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-7.  🔒 Вопрос закрыт.[#31124](https://github.com/offensive-vk/offensive-vk/issues/31124)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-8.  🔒 Вопрос закрыт.[#31123](https://github.com/offensive-vk/offensive-vk/issues/31123)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-9.  🔒 Вопрос закрыт.[#31122](https://github.com/offensive-vk/offensive-vk/issues/31122)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-10. 🔒 Вопрос закрыт.[#31121](https://github.com/offensive-vk/offensive-vk/issues/31121)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-11. 🔒 Вопрос закрыт.[#31120](https://github.com/offensive-vk/offensive-vk/issues/31120)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-12. 🔒 Вопрос закрыт.[#31119](https://github.com/offensive-vk/offensive-vk/issues/31119)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-13. 🔒 Вопрос закрыт.[#31118](https://github.com/offensive-vk/offensive-vk/issues/31118)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-14. 🔒 Вопрос закрыт.[#31117](https://github.com/offensive-vk/offensive-vk/issues/31117)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
-15. 🔒 Вопрос закрыт.[#31116](https://github.com/offensive-vk/offensive-vk/issues/31116)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+1.  🔒 Вопрос закрыт.[#31144](https://github.com/offensive-vk/offensive-vk/issues/31144)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+2.  🔒 Вопрос закрыт.[#31142](https://github.com/offensive-vk/offensive-vk/issues/31142)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+3.  🔒 Вопрос закрыт.[#31141](https://github.com/offensive-vk/offensive-vk/issues/31141)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+4.  🔒 Вопрос закрыт.[#31139](https://github.com/offensive-vk/offensive-vk/issues/31139)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+5.  🔒 Вопрос закрыт.[#31138](https://github.com/offensive-vk/offensive-vk/issues/31138)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+6.  🔒 Вопрос закрыт.[#31137](https://github.com/offensive-vk/offensive-vk/issues/31137)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+7.  🔒 Вопрос закрыт.[#31135](https://github.com/offensive-vk/offensive-vk/issues/31135)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+8.  🔒 Вопрос закрыт.[#31134](https://github.com/offensive-vk/offensive-vk/issues/31134)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+9.  🔒 Вопрос закрыт.[#31133](https://github.com/offensive-vk/offensive-vk/issues/31133)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+10. 🔒 Вопрос закрыт.[#31132](https://github.com/offensive-vk/offensive-vk/issues/31132)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+11. 🔒 Вопрос закрыт.[#31131](https://github.com/offensive-vk/offensive-vk/issues/31131)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+12. 🔒 Вопрос закрыт.[#31130](https://github.com/offensive-vk/offensive-vk/issues/31130)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+13. 🔒 Вопрос закрыт.[#31129](https://github.com/offensive-vk/offensive-vk/issues/31129)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+14. 🔒 Вопрос закрыт.[#31128](https://github.com/offensive-vk/offensive-vk/issues/31128)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
+15. 🔒 Вопрос закрыт.[#31125](https://github.com/offensive-vk/offensive-vk/issues/31125)в[наступление-вк/наступление-вк](https://github.com/offensive-vk/offensive-vk)
     <!--END_SECTION:activity-->
 
 </p>
