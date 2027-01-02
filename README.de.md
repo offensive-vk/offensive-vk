@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝„Es ist besser zu warten, bis ein produktiver Programmierer verfügbar ist, als darauf zu warten, dass der erste verfügbare Programmierer produktiv wird.“ – Steve McConnell❞</i>
+<i>❝Festplatten reagieren so empfindlich auf Vibrationen, dass schon das bloße Anschreien ihre Leistung beeinträchtigt.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
