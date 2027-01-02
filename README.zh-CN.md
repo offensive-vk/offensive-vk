@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝“等待一个高效的程序员变得可用比等待第一个可用的程序员变得高效更好。”- Steve McConnell❞</i>
+<i>❝硬盘对振动非常敏感，仅仅对它们尖叫就会降低其性能。❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
