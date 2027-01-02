@@ -58,7 +58,7 @@
 
 <!--STARTS_HERE_QUOTE_README-->
 
-<i>❝"Müsait olan ilk programcının üretken olmasını beklemek yerine üretken bir programcının ortaya çıkmasını beklemek daha iyidir." - Steve McConnell❞</i>
+<i>❝Sabit diskler titreşime karşı o kadar hassastır ki onlara bağırmak bile performanslarını düşürür.❞</i>
 
 <!--ENDS_HERE_QUOTE_README-->
 
